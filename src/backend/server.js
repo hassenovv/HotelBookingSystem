@@ -1,10 +1,10 @@
 /* ==========================================================
    server.js  -  BACKEND of the hotel booking system
-   Run:  node backend/server.js      then open  http://localhost:3000
+   Run:  node src/backend/server.js      then open  http://localhost:3000
 
    No npm packages needed: only Node.js built-ins
      node:http    web server
-     node:sqlite  database (file backend/hotel.db)
+     node:sqlite  database (file src/backend/hotel.db)
 
    What it does (same rules as in the reports):
    - serves the website files (HTML/CSS/JS)

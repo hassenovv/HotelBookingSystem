@@ -1,4 +1,14 @@
-backend/hotel.db-wal
-backend/hotel.db-shm
+# database file is created automatically on first start (schema + seed)
+src/backend/hotel.db
+src/backend/hotel.db-wal
+src/backend/hotel.db-shm
+*.db-wal
+*.db-shm
+# secrets and local settings
+.env
 node_modules/
 .DS_Store
+# test run output
+e2e/shots/
+e2e/results.json
+__pycache__/

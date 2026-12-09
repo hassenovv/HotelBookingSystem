@@ -1,5 +1,5 @@
 -- seed.sql: starting data of the hotel (3 room types, 40 rooms, no bookings)
--- Rebuild an empty database:  cat schema.sql seed.sql | sqlite3 hotel.db
+-- Rebuild an empty database:  cat src/backend/schema.sql seed/seed.sql | sqlite3 src/backend/hotel.db   (the server also seeds an empty database by itself)
 
 INSERT INTO room_types (room_type_id, type_name, price_per_night) VALUES (1, 'Standard', 90);
 INSERT INTO room_types (room_type_id, type_name, price_per_night) VALUES (2, 'Deluxe', 150);
