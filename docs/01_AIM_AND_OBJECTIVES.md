@@ -16,7 +16,7 @@ Build a hotel booking website with a backend and a database, so that a guest can
 | 5 | A failed payment leaves no booking and frees the room | E2E-06 (declined card) | Done |
 | 6 | A guest can find and cancel a booking by e-mail | E2E-03, E2E-04 | Done |
 | 7 | Staff see, filter, confirm and cancel bookings | Staff panel (`staff.html`) | Done (no login yet) |
-| 8 | The system is tested in a real browser against the real database | `e2e/e2e_test.py`, 19 journeys, report in `docs/reports/E2E_TEST_REPORT.pdf` | Done; 3 findings documented |
+| 8 | The system is tested in a real browser against the real database | `e2e/e2e_test.py`, 19 journeys, results in `docs/TESTING.md` | Done; 3 findings documented |
 
 ## Users
 - **Guests** book and pay online.

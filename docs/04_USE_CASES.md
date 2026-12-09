@@ -39,6 +39,8 @@ flowchart LR
   M --- UC11
 ```
 
+![Use-case diagram](img/use-case-diagram.png)
+
 | Use case | Actor | Main flow | Failure handled |
 |----------|-------|-----------|-----------------|
 | Search free rooms | Guest | Choose dates, see free rooms and the price per type | Check-out before check-in, more than 30 nights |

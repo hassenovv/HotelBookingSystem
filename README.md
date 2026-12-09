@@ -72,7 +72,7 @@ docs/          aim and objectives, competitors, SWOT, use cases, ER diagram, tes
 3. [SWOT](docs/03_SWOT.md)
 4. [Use-case diagram](docs/04_USE_CASES.md)
 5. [ER diagram](docs/05_ER_DIAGRAM.md)
-6. Test reports: [`docs/reports/`](docs/reports/) (backend, database, frontend, end-to-end)
+6. [Testing and open bugs](docs/TESTING.md)
 
 ## Tests
 
